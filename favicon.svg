@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 172" role="img" aria-label="Thermolio">
+<style>svg{color:#141b16}@media (prefers-color-scheme:dark){svg{color:#eef2ef}}</style>
+<g transform="translate(15.08 13.81)">
+<style>.tl-o{fill:none;stroke:currentColor;stroke-width:3.4px;stroke-miterlimit:10}.tl-f{fill:currentColor}</style>
+<g transform="translate(-61.31 -32.10)"><rect class="tl-f" x="174.59" y="45.91" width="15.07" height="15.07" transform="translate(235.57 -128.68) rotate(90)"/>
+<line class="tl-f" x1="174.59" y1="45.89" x2="189.66" y2="60.96"/>
+<rect class="tl-f" x="193.09" y="32.1" width="10.04" height="10.04" transform="translate(160.99 235.24) rotate(-90)"/>
+<line class="tl-f" x1="193.09" y1="42.15" x2="203.14" y2="32.1"/>
+<line class="tl-o" x1="133.7" y1="140.43" x2="133.99" y2="105.79"/>
+<polygon class="tl-o" points="133.99 69.05 169.31 69.05 169.84 104.97 133.99 104.97 133.99 69.05"/>
+<rect class="tl-o" x="97.75" y="32.84" width="35.76" height="36.24"/>
+<line class="tl-o" x1="98.33" y1="33.64" x2="169.31" y2="104.51"/>
+<line class="tl-o" x1="133.51" y1="176.14" x2="133.51" y2="140.54"/>
+<polyline class="tl-o" points="133.99 140.38 97.75 140.38 97.75 104.97 133.99 104.97"/>
+<polyline class="tl-o" points="97.75 140.38 97.75 176.11 170.75 176.47 170.75 176.47 61.31 69.05 61.31 69.05 97.75 69.05 97.75 104.97"/></g></g></svg>

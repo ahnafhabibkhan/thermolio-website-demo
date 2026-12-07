@@ -1,0 +1,1 @@
+var e={en:`en-CA`,fr:`fr-CA`};function t(t,n,r=0){return new Intl.NumberFormat(e[n],{style:`currency`,currency:`CAD`,currencyDisplay:`narrowSymbol`,minimumFractionDigits:r,maximumFractionDigits:r}).format(t)}function n(t,n,r=0){return new Intl.NumberFormat(e[n],{minimumFractionDigits:r,maximumFractionDigits:r}).format(t)}export{n,t};
